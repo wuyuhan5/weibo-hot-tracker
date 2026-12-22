@@ -2,6 +2,7 @@
 """
 Fetch Weibo organic Top 10 hot search topics (excluding pinned & ad items)
 and save hourly snapshots (09:00–24:00 Beijing Time) into data/YYYY-MM-DD.json.
+Automatically retains only the most recent 5 days of records.
 
 Zero third-party dependencies (Python 3.9+ standard library only).
 """
@@ -23,6 +24,7 @@ from typing import Any
 CST = dt.timezone(dt.timedelta(hours=8))
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
+DEFAULT_RETENTION_DAYS = 5
 
 AD_LABELS = {"荐", "商", "广告", "推广"}
 PINNED_MARKERS = ("置顶", "📌")
@@ -205,7 +207,26 @@ def fetch_top10() -> tuple[list[dict[str, Any]], str]:
     raise RuntimeError("All data sources failed: " + " | ".join(errors))
 
 
-def save_snapshot(target_date: str, slot: str, items: list[dict[str, Any]], source: str, fetched_at: str) -> None:
+def prune_old_snapshots(retain_days: int) -> list[str]:
+    """Keep only the most recent `retain_days` daily JSON files and remove older ones."""
+    if retain_days <= 0:
+        return []
+    day_files = sorted(DATA_DIR.glob("????-??-??.json"), key=lambda p: p.stem, reverse=True)
+    removed: list[str] = []
+    for stale in day_files[retain_days:]:
+        stale.unlink(missing_ok=True)
+        removed.append(stale.name)
+    return removed
+
+
+def save_snapshot(
+    target_date: str,
+    slot: str,
+    items: list[dict[str, Any]],
+    source: str,
+    fetched_at: str,
+    retain_days: int = DEFAULT_RETENTION_DAYS,
+) -> list[str]:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     day_file = DATA_DIR / f"{target_date}.json"
 
@@ -230,6 +251,8 @@ def save_snapshot(target_date: str, slot: str, items: list[dict[str, Any]], sour
 
     day_file.write_text(json.dumps(day_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    removed = prune_old_snapshots(retain_days)
+
     dates = sorted(
         (p.stem for p in DATA_DIR.glob("????-??-??.json")),
         reverse=True,
@@ -238,16 +261,24 @@ def save_snapshot(target_date: str, slot: str, items: list[dict[str, Any]], sour
         "dates": dates,
         "latest_date": dates[0] if dates else target_date,
         "updated_at": fetched_at,
+        "retention_days": retain_days,
     }
     (DATA_DIR / "index.json").write_text(
         json.dumps(index_data, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    return removed
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch Weibo organic Top 10 hot search.")
     parser.add_argument("--slot", default="", help="Optional slot override, e.g. 21:00 or 24:00")
+    parser.add_argument(
+        "--retain-days",
+        type=int,
+        default=DEFAULT_RETENTION_DAYS,
+        help=f"Number of most recent days to retain (default: {DEFAULT_RETENTION_DAYS})",
+    )
     args = parser.parse_args()
 
     now_cst = dt.datetime.now(CST)
@@ -255,9 +286,11 @@ def main() -> int:
     fetched_at = now_cst.strftime("%Y-%m-%d %H:%M:%S")
 
     items, source = fetch_top10()
-    save_snapshot(target_date, slot, items, source, fetched_at)
+    removed = save_snapshot(target_date, slot, items, source, fetched_at, retain_days=args.retain_days)
 
     print(f"[OK] Saved {len(items)} items for {target_date} slot {slot} via {source} at {fetched_at}")
+    if removed:
+        print(f"[PRUNE] Removed snapshots beyond {args.retain_days} days: {', '.join(removed)}")
     for item in items:
         tag = f" [{item['label']}]" if item["label"] else ""
         print(f"  {item['rank']:>2}. {item['title']}{tag} ({item['hot']})")
