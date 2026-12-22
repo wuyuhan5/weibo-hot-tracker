@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "slots": {
+    "01:00": {
+      "slot": "01:00",
+      "fetched_at": "2026-12-23 01:10:50",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "中国半导体行业协会发表最新声明",
+          "hot": 586380,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%8D%8A%E5%AF%BC%E4%BD%93%E8%A1%8C%E4%B8%9A%E5%8D%8F%E4%BC%9A%E5%8F%91%E8%A1%A8%E6%9C%80%E6%96%B0%E5%A3%B0%E6%98%8E%23"
+        },
+        {
+          "rank": 2,
+          "title": "剧集大盘跌破一亿",
+          "hot": 422920,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%89%A7%E9%9B%86%E5%A4%A7%E7%9B%98%E8%B7%8C%E7%A0%B4%E4%B8%80%E4%BA%BF%23"
+        },
+        {
+          "rank": 3,
+          "title": "多项交通重点项目取得进展",
+          "hot": 323041,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E9%A1%B9%E4%BA%A4%E9%80%9A%E9%87%8D%E7%82%B9%E9%A1%B9%E7%9B%AE%E5%8F%96%E5%BE%97%E8%BF%9B%E5%B1%95%23"
+        },
+        {
+          "rank": 4,
+          "title": "王楚然 出圈",
+          "hot": 295209,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%20%E5%87%BA%E5%9C%88%23"
+        },
+        {
+          "rank": 5,
+          "title": "字节23.32亿上海拿地",
+          "hot": 233135,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%97%E8%8A%8223.32%E4%BA%BF%E4%B8%8A%E6%B5%B7%E6%8B%BF%E5%9C%B0%23"
+        },
+        {
+          "rank": 6,
+          "title": "王鸥变样了",
+          "hot": 217043,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E9%B8%A5%E5%8F%98%E6%A0%B7%E4%BA%86%23"
+        },
+        {
+          "rank": 7,
+          "title": "李乃文在暗示谁",
+          "hot": 211456,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E4%B9%83%E6%96%87%E5%9C%A8%E6%9A%97%E7%A4%BA%E8%B0%81%23"
+        },
+        {
+          "rank": 8,
+          "title": "高中生确诊白血病后冻精家人发声",
+          "hot": 203585,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E4%B8%AD%E7%94%9F%E7%A1%AE%E8%AF%8A%E7%99%BD%E8%A1%80%E7%97%85%E5%90%8E%E5%86%BB%E7%B2%BE%E5%AE%B6%E4%BA%BA%E5%8F%91%E5%A3%B0%23"
+        },
+        {
+          "rank": 9,
+          "title": "京东称追觅付出沉重代价",
+          "hot": 169108,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E7%A7%B0%E8%BF%BD%E8%A7%85%E4%BB%98%E5%87%BA%E6%B2%89%E9%87%8D%E4%BB%A3%E4%BB%B7%23"
+        },
+        {
+          "rank": 10,
+          "title": "司马懿直播被封禁",
+          "hot": 168492,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%B8%E9%A9%AC%E6%87%BF%E7%9B%B4%E6%92%AD%E8%A2%AB%E5%B0%81%E7%A6%81%23"
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-23 01:10:50"
+}
