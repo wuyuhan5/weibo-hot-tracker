@@ -1,9 +1,6 @@
 name: Fetch Weibo Hot Search Top 10
 
 on:
-  schedule:
-    # 北京时间 09:05 - 23:05 及次日 00:05（对应 UTC 01:05 - 16:05），每小时错峰执行
-    - cron: '17 1-16 * * *'
   workflow_dispatch:
     inputs:
       slot:
