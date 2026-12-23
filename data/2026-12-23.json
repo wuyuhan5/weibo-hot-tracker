@@ -1002,7 +1002,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%23"
         }
       ]
+    },
+    "24:00": {
+      "slot": "24:00",
+      "fetched_at": "2026-12-24 00:01:16",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "新绛爆炸",
+          "hot": 2627073,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%23"
+        },
+        {
+          "rank": 2,
+          "title": "村驴麻辣烫商品下架",
+          "hot": 1025586,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%91%E9%A9%B4%E9%BA%BB%E8%BE%A3%E7%83%AB%E5%95%86%E5%93%81%E4%B8%8B%E6%9E%B6%23"
+        },
+        {
+          "rank": 3,
+          "title": "以制度确定性提振民企信心",
+          "hot": 813982,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%88%B6%E5%BA%A6%E7%A1%AE%E5%AE%9A%E6%80%A7%E6%8F%90%E6%8C%AF%E6%B0%91%E4%BC%81%E4%BF%A1%E5%BF%83%23"
+        },
+        {
+          "rank": 4,
+          "title": "DeepSeek开到1000万招人",
+          "hot": 479989,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA%23"
+        },
+        {
+          "rank": 5,
+          "title": "郭二娃被执行死刑",
+          "hot": 424644,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%23"
+        },
+        {
+          "rank": 6,
+          "title": "山西运城一厂区爆炸",
+          "hot": 380954,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8%23"
+        },
+        {
+          "rank": 7,
+          "title": "程序员被AI烤到0.74",
+          "hot": 368651,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A8%8B%E5%BA%8F%E5%91%98%E8%A2%ABAI%E7%83%A4%E5%88%B00.74%23"
+        },
+        {
+          "rank": 8,
+          "title": "白小纯是献丑了不是出丑了",
+          "hot": 350641,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%98%AF%E7%8C%AE%E4%B8%91%E4%BA%86%E4%B8%8D%E6%98%AF%E5%87%BA%E4%B8%91%E4%BA%86%23"
+        },
+        {
+          "rank": 9,
+          "title": "虞书欣贴脸开大林更新好敢说",
+          "hot": 342240,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%99%9E%E4%B9%A6%E6%AC%A3%E8%B4%B4%E8%84%B8%E5%BC%80%E5%A4%A7%E6%9E%97%E6%9B%B4%E6%96%B0%E5%A5%BD%E6%95%A2%E8%AF%B4%23"
+        },
+        {
+          "rank": 10,
+          "title": "内娱进入大延期时代",
+          "hot": 337718,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%86%85%E5%A8%B1%E8%BF%9B%E5%85%A5%E5%A4%A7%E5%BB%B6%E6%9C%9F%E6%97%B6%E4%BB%A3%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-23 23:01:16"
+  "updated_at": "2026-12-24 00:01:16"
 }
