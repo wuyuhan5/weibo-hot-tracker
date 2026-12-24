@@ -848,7 +848,84 @@
           "url": "https://s.weibo.com/weibo?q=%23Bin%E7%BB%AD%E7%BA%A6BLG%E4%B8%A4%E5%B9%B4%23"
         }
       ]
+    },
+    "20:00": {
+      "slot": "20:00",
+      "fetched_at": "2026-12-24 20:01:28",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "AI一天 人间一年",
+          "hot": 1626116,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23AI%E4%B8%80%E5%A4%A9%20%E4%BA%BA%E9%97%B4%E4%B8%80%E5%B9%B4%23"
+        },
+        {
+          "rank": 2,
+          "title": "央视起底社保挂靠代缴",
+          "hot": 903281,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4%23"
+        },
+        {
+          "rank": 3,
+          "title": "小包裹澎湃发展新活力",
+          "hot": 698884,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%8C%85%E8%A3%B9%E6%BE%8E%E6%B9%83%E5%8F%91%E5%B1%95%E6%96%B0%E6%B4%BB%E5%8A%9B%23"
+        },
+        {
+          "rank": 4,
+          "title": "厉娜被易立竞看穿了",
+          "hot": 642311,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%A2%AB%E6%98%93%E7%AB%8B%E7%AB%9E%E7%9C%8B%E7%A9%BF%E4%BA%86%23"
+        },
+        {
+          "rank": 5,
+          "title": "腾讯龙虾只活了9个月",
+          "hot": 417208,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88%23"
+        },
+        {
+          "rank": 6,
+          "title": "后会友期大结局集体破防",
+          "hot": 381566,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E9%9B%86%E4%BD%93%E7%A0%B4%E9%98%B2%23"
+        },
+        {
+          "rank": 7,
+          "title": "学生之间AI的使用差距已经拉开了",
+          "hot": 263035,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A6%E7%94%9F%E4%B9%8B%E9%97%B4AI%E7%9A%84%E4%BD%BF%E7%94%A8%E5%B7%AE%E8%B7%9D%E5%B7%B2%E7%BB%8F%E6%8B%89%E5%BC%80%E4%BA%86%23"
+        },
+        {
+          "rank": 8,
+          "title": "王子璇自己哭成那样还在安慰许飞",
+          "hot": 250240,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E8%87%AA%E5%B7%B1%E5%93%AD%E6%88%90%E9%82%A3%E6%A0%B7%E8%BF%98%E5%9C%A8%E5%AE%89%E6%85%B0%E8%AE%B8%E9%A3%9E%23"
+        },
+        {
+          "rank": 9,
+          "title": "收养宫百万救援中心开通国内账号",
+          "hot": 216568,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%94%B6%E5%85%BB%E5%AE%AB%E7%99%BE%E4%B8%87%E6%95%91%E6%8F%B4%E4%B8%AD%E5%BF%83%E5%BC%80%E9%80%9A%E5%9B%BD%E5%86%85%E8%B4%A6%E5%8F%B7%23"
+        },
+        {
+          "rank": 10,
+          "title": "天津警方介入幼儿园虐童事件",
+          "hot": 212554,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E6%B4%A5%E8%AD%A6%E6%96%B9%E4%BB%8B%E5%85%A5%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%99%90%E7%AB%A5%E4%BA%8B%E4%BB%B6%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-24 19:01:18"
+  "updated_at": "2026-12-24 20:01:28"
 }
