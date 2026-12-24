@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "slots": {
+    "09:00": {
+      "slot": "09:00",
+      "fetched_at": "2026-12-24 09:01:13",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "山西运城一厂区爆炸",
+          "hot": 1211090,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E7%88%86%E7%82%B8%23"
+        },
+        {
+          "rank": 2,
+          "title": "张萌把白小纯护在身后",
+          "hot": 849908,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E6%8A%8A%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%8A%A4%E5%9C%A8%E8%BA%AB%E5%90%8E%23"
+        },
+        {
+          "rank": 3,
+          "title": "以制度确定性提振民企信心",
+          "hot": 671417,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E5%88%B6%E5%BA%A6%E7%A1%AE%E5%AE%9A%E6%80%A7%E6%8F%90%E6%8C%AF%E6%B0%91%E4%BC%81%E4%BF%A1%E5%BF%83%23"
+        },
+        {
+          "rank": 4,
+          "title": "女子吐槽婆婆不听劝用洗衣机烘酸菜",
+          "hot": 648045,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%90%90%E6%A7%BD%E5%A9%86%E5%A9%86%E4%B8%8D%E5%90%AC%E5%8A%9D%E7%94%A8%E6%B4%97%E8%A1%A3%E6%9C%BA%E7%83%98%E9%85%B8%E8%8F%9C%23"
+        },
+        {
+          "rank": 5,
+          "title": "新绛爆炸当班15人已救出9人",
+          "hot": 612347,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E5%BD%93%E7%8F%AD15%E4%BA%BA%E5%B7%B2%E6%95%91%E5%87%BA9%E4%BA%BA%23"
+        },
+        {
+          "rank": 6,
+          "title": "Anthropic宣布将对人类实施知识禁运",
+          "hot": 568803,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23Anthropic%E5%AE%A3%E5%B8%83%E5%B0%86%E5%AF%B9%E4%BA%BA%E7%B1%BB%E5%AE%9E%E6%96%BD%E7%9F%A5%E8%AF%86%E7%A6%81%E8%BF%90%23"
+        },
+        {
+          "rank": 7,
+          "title": "新绛化工厂爆炸现场航拍画面",
+          "hot": 538470,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%8E%B0%E5%9C%BA%E8%88%AA%E6%8B%8D%E7%94%BB%E9%9D%A2%23"
+        },
+        {
+          "rank": 8,
+          "title": "男友月给2万5女方放弃事业怕后悔",
+          "hot": 449563,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%8F%8B%E6%9C%88%E7%BB%992%E4%B8%875%E5%A5%B3%E6%96%B9%E6%94%BE%E5%BC%83%E4%BA%8B%E4%B8%9A%E6%80%95%E5%90%8E%E6%82%94%23"
+        },
+        {
+          "rank": 9,
+          "title": "反人类暴行豆瓣2026评分最高华语剧集",
+          "hot": 328911,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%8D%E4%BA%BA%E7%B1%BB%E6%9A%B4%E8%A1%8C%E8%B1%86%E7%93%A32026%E8%AF%84%E5%88%86%E6%9C%80%E9%AB%98%E5%8D%8E%E8%AF%AD%E5%89%A7%E9%9B%86%23"
+        },
+        {
+          "rank": 10,
+          "title": "参加2027春晚彩排的明星",
+          "hot": 326642,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%82%E5%8A%A02027%E6%98%A5%E6%99%9A%E5%BD%A9%E6%8E%92%E7%9A%84%E6%98%8E%E6%98%9F%23"
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-12-24 09:01:13"
+}
