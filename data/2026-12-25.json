@@ -694,7 +694,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%20%E6%B5%B7%E5%BA%95%E6%8D%9E%23"
         }
       ]
+    },
+    "18:00": {
+      "slot": "18:00",
+      "fetched_at": "2026-12-25 18:01:14",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "后会友期 耍我",
+          "hot": 1765339,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%80%8D%E6%88%91%23"
+        },
+        {
+          "rank": 2,
+          "title": "香港中文大学深圳经管学院发声",
+          "hot": 1440415,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E7%BB%8F%E7%AE%A1%E5%AD%A6%E9%99%A2%E5%8F%91%E5%A3%B0%23"
+        },
+        {
+          "rank": 3,
+          "title": "三十项举措护航民营经济高质量发展",
+          "hot": 738571,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E5%8D%81%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%23"
+        },
+        {
+          "rank": 4,
+          "title": "马天宇回应不和好",
+          "hot": 737882,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%9B%9E%E5%BA%94%E4%B8%8D%E5%92%8C%E5%A5%BD%23"
+        },
+        {
+          "rank": 5,
+          "title": "上海司机一天跑3600像回十年前",
+          "hot": 733186,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%8F%B8%E6%9C%BA%E4%B8%80%E5%A4%A9%E8%B7%913600%E5%83%8F%E5%9B%9E%E5%8D%81%E5%B9%B4%E5%89%8D%23"
+        },
+        {
+          "rank": 6,
+          "title": "上海7米C罗雕像连夜拆除",
+          "hot": 712336,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B77%E7%B1%B3C%E7%BD%97%E9%9B%95%E5%83%8F%E8%BF%9E%E5%A4%9C%E6%8B%86%E9%99%A4%23"
+        },
+        {
+          "rank": 7,
+          "title": "后会友期观众来信居然是真的",
+          "hot": 659483,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%A7%82%E4%BC%97%E6%9D%A5%E4%BF%A1%E5%B1%85%E7%84%B6%E6%98%AF%E7%9C%9F%E7%9A%84%23"
+        },
+        {
+          "rank": 8,
+          "title": "白小纯 长春",
+          "hot": 419578,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E9%95%BF%E6%98%A5%23"
+        },
+        {
+          "rank": 9,
+          "title": "后会友期下期才是真结局",
+          "hot": 312798,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8B%E6%9C%9F%E6%89%8D%E6%98%AF%E7%9C%9F%E7%BB%93%E5%B1%80%23"
+        },
+        {
+          "rank": 10,
+          "title": "雷军直播被问什么时候造火箭",
+          "hot": 301192,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E8%A2%AB%E9%97%AE%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%80%A0%E7%81%AB%E7%AE%AD%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-25 17:01:17"
+  "updated_at": "2026-12-25 18:01:14"
 }
