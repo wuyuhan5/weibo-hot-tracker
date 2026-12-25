@@ -771,7 +771,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E8%A2%AB%E9%97%AE%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%80%A0%E7%81%AB%E7%AE%AD%23"
         }
       ]
+    },
+    "19:00": {
+      "slot": "19:00",
+      "fetched_at": "2026-12-25 19:01:15",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "人民日报评上海打车新规",
+          "hot": 1048353,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23"
+        },
+        {
+          "rank": 2,
+          "title": "马斯克称日本正走向消亡",
+          "hot": 760988,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%AD%A3%E8%B5%B0%E5%90%91%E6%B6%88%E4%BA%A1%23"
+        },
+        {
+          "rank": 3,
+          "title": "三十项举措护航民营经济高质量发展",
+          "hot": 576920,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E5%8D%81%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%23"
+        },
+        {
+          "rank": 4,
+          "title": "白小纯 长春",
+          "hot": 575392,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E9%95%BF%E6%98%A5%23"
+        },
+        {
+          "rank": 5,
+          "title": "雷军直播被问什么时候造火箭",
+          "hot": 574199,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%9B%B4%E6%92%AD%E8%A2%AB%E9%97%AE%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%80%A0%E7%81%AB%E7%AE%AD%23"
+        },
+        {
+          "rank": 6,
+          "title": "疑遭霸凌跳楼女员工同事发声",
+          "hot": 572637,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E8%B7%B3%E6%A5%BC%E5%A5%B3%E5%91%98%E5%B7%A5%E5%90%8C%E4%BA%8B%E5%8F%91%E5%A3%B0%23"
+        },
+        {
+          "rank": 7,
+          "title": "后会友期 耍我",
+          "hot": 570579,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%80%8D%E6%88%91%23"
+        },
+        {
+          "rank": 8,
+          "title": "青稚两个小时太久了",
+          "hot": 568301,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%A4%E4%B8%AA%E5%B0%8F%E6%97%B6%E5%A4%AA%E4%B9%85%E4%BA%86%23"
+        },
+        {
+          "rank": 9,
+          "title": "后会友期观众来信居然是真的",
+          "hot": 565626,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%A7%82%E4%BC%97%E6%9D%A5%E4%BF%A1%E5%B1%85%E7%84%B6%E6%98%AF%E7%9C%9F%E7%9A%84%23"
+        },
+        {
+          "rank": 10,
+          "title": "中方回应特朗普将限制芯片出口",
+          "hot": 563836,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E9%99%90%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-25 18:01:14"
+  "updated_at": "2026-12-25 19:01:15"
 }
