@@ -848,7 +848,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%23"
         }
       ]
+    },
+    "20:00": {
+      "slot": "20:00",
+      "fetched_at": "2026-12-26 20:01:14",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "白小纯转会挂牌",
+          "hot": 1773055,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BD%AC%E4%BC%9A%E6%8C%82%E7%89%8C%23"
+        },
+        {
+          "rank": 2,
+          "title": "PEL选手挂牌名单公示",
+          "hot": 1680788,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E9%80%89%E6%89%8B%E6%8C%82%E7%89%8C%E5%90%8D%E5%8D%95%E5%85%AC%E7%A4%BA%23"
+        },
+        {
+          "rank": 3,
+          "title": "元旦临近各地消费市场暖意浓",
+          "hot": 907203,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%85%83%E6%97%A6%E4%B8%B4%E8%BF%91%E5%90%84%E5%9C%B0%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%9A%96%E6%84%8F%E6%B5%93%23"
+        },
+        {
+          "rank": 4,
+          "title": "现在就出发",
+          "hot": 797377,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%23"
+        },
+        {
+          "rank": 5,
+          "title": "豆包反复提醒男子就医查出颅内出血",
+          "hot": 398779,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80%23"
+        },
+        {
+          "rank": 6,
+          "title": "王者瑶霜冬藏皮肤PV",
+          "hot": 330235,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%85%E7%91%B6%E9%9C%9C%E5%86%AC%E8%97%8F%E7%9A%AE%E8%82%A4PV%23"
+        },
+        {
+          "rank": 7,
+          "title": "女子捡2.7万元手机称损坏已丢弃",
+          "hot": 329447,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%8D%A12.7%E4%B8%87%E5%85%83%E6%89%8B%E6%9C%BA%E7%A7%B0%E6%8D%9F%E5%9D%8F%E5%B7%B2%E4%B8%A2%E5%BC%83%23"
+        },
+        {
+          "rank": 8,
+          "title": "刺激杯",
+          "hot": 329201,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%88%BA%E6%BF%80%E6%9D%AF%23"
+        },
+        {
+          "rank": 9,
+          "title": "为什么戴智能手表的人越来越多了",
+          "hot": 329052,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%B4%E6%99%BA%E8%83%BD%E6%89%8B%E8%A1%A8%E7%9A%84%E4%BA%BA%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E4%BA%86%23"
+        },
+        {
+          "rank": 10,
+          "title": "林更新模仿虞书欣饭撒像中风",
+          "hot": 328634,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9E%97%E6%9B%B4%E6%96%B0%E6%A8%A1%E4%BB%BF%E8%99%9E%E4%B9%A6%E6%AC%A3%E9%A5%AD%E6%92%92%E5%83%8F%E4%B8%AD%E9%A3%8E%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-26 19:01:13"
+  "updated_at": "2026-12-26 20:01:14"
 }
