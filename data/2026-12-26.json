@@ -309,7 +309,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E6%B5%81%E5%A4%B1%E6%B5%B7%E5%A4%9680%E5%B9%B4%E7%9A%84%E6%96%87%E7%89%A9%E5%9B%9E%E5%9B%BD%E4%BA%86%23"
         }
       ]
+    },
+    "13:00": {
+      "slot": "13:00",
+      "fetched_at": "2026-12-26 13:01:19",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "中国人均每年吃巧克力不到100克",
+          "hot": 1115214,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23"
+        },
+        {
+          "rank": 2,
+          "title": "存储芯片价格或将反转",
+          "hot": 818058,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23"
+        },
+        {
+          "rank": 3,
+          "title": "30项硬举措护航民营经济",
+          "hot": 668266,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23"
+        },
+        {
+          "rank": 4,
+          "title": "田曦薇张凌赫 脚尖摩挲",
+          "hot": 591427,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E5%BC%A0%E5%87%8C%E8%B5%AB%20%E8%84%9A%E5%B0%96%E6%91%A9%E6%8C%B2%23"
+        },
+        {
+          "rank": 5,
+          "title": "金价暴跌核心原因",
+          "hot": 392753,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23"
+        },
+        {
+          "rank": 6,
+          "title": "PEL",
+          "hot": 391592,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%23"
+        },
+        {
+          "rank": 7,
+          "title": "为啥有那么多人相信有假鸡蛋的原因",
+          "hot": 327071,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%BA%E5%95%A5%E6%9C%89%E9%82%A3%E4%B9%88%E5%A4%9A%E4%BA%BA%E7%9B%B8%E4%BF%A1%E6%9C%89%E5%81%87%E9%B8%A1%E8%9B%8B%E7%9A%84%E5%8E%9F%E5%9B%A0%23"
+        },
+        {
+          "rank": 8,
+          "title": "PEL刺激杯总决赛跳点",
+          "hot": 291794,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E5%88%BA%E6%BF%80%E6%9D%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E8%B7%B3%E7%82%B9%23"
+        },
+        {
+          "rank": 9,
+          "title": "郑合惠子没在任宥纶面前犯过错",
+          "hot": 291250,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E6%B2%A1%E5%9C%A8%E4%BB%BB%E5%AE%A5%E7%BA%B6%E9%9D%A2%E5%89%8D%E7%8A%AF%E8%BF%87%E9%94%99%23"
+        },
+        {
+          "rank": 10,
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "hot": 290470,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-26 12:01:15"
+  "updated_at": "2026-12-26 13:01:19"
 }
