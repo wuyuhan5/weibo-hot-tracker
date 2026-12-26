@@ -232,7 +232,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E6%A0%A1%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23"
         }
       ]
+    },
+    "12:00": {
+      "slot": "12:00",
+      "fetched_at": "2026-12-26 12:01:15",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "22岁乡镇女教师厕所烧炭身亡",
+          "hot": 1323001,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23"
+        },
+        {
+          "rank": 2,
+          "title": "后会友期节目组太傲慢了",
+          "hot": 899585,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23"
+        },
+        {
+          "rank": 3,
+          "title": "30项硬举措护航民营经济",
+          "hot": 717073,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23"
+        },
+        {
+          "rank": 4,
+          "title": "郑合惠子任宥纶官宣恋情了",
+          "hot": 637929,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85%E4%BA%86%23"
+        },
+        {
+          "rank": 5,
+          "title": "厉娜 想和好",
+          "hot": 348343,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E6%83%B3%E5%92%8C%E5%A5%BD%23"
+        },
+        {
+          "rank": 6,
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "hot": 336870,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23"
+        },
+        {
+          "rank": 7,
+          "title": "存储芯片价格或将反转",
+          "hot": 295665,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23"
+        },
+        {
+          "rank": 8,
+          "title": "校方回应乡镇女教师厕所烧炭身亡",
+          "hot": 292924,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%A0%A1%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23"
+        },
+        {
+          "rank": 9,
+          "title": "晴雯扮演者安雯讣告",
+          "hot": 288184,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%AE%89%E9%9B%AF%E8%AE%A3%E5%91%8A%23"
+        },
+        {
+          "rank": 10,
+          "title": "流失海外80年的文物回国了",
+          "hot": 287748,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%81%E5%A4%B1%E6%B5%B7%E5%A4%9680%E5%B9%B4%E7%9A%84%E6%96%87%E7%89%A9%E5%9B%9E%E5%9B%BD%E4%BA%86%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-26 11:01:14"
+  "updated_at": "2026-12-26 12:01:15"
 }
