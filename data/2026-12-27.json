@@ -540,7 +540,84 @@
           "url": "https://s.weibo.com/weibo?q=%23AI%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%95%88%E7%8E%87%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86%23"
         }
       ]
+    },
+    "16:00": {
+      "slot": "16:00",
+      "fetched_at": "2026-12-27 16:01:15",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "白小纯 没空",
+          "hot": 1518016,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E6%B2%A1%E7%A9%BA%23"
+        },
+        {
+          "rank": 2,
+          "title": "买短途高铁蹭商务座饭将成历史",
+          "hot": 893696,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23"
+        },
+        {
+          "rank": 3,
+          "title": "以智能制造激活工业新动能",
+          "hot": 702501,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0%E6%BF%80%E6%B4%BB%E5%B7%A5%E4%B8%9A%E6%96%B0%E5%8A%A8%E8%83%BD%23"
+        },
+        {
+          "rank": 4,
+          "title": "马斯克预测2035工作成爱好",
+          "hot": 603394,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B2035%E5%B7%A5%E4%BD%9C%E6%88%90%E7%88%B1%E5%A5%BD%23"
+        },
+        {
+          "rank": 5,
+          "title": "打铁花演员全身着火跳入湖中",
+          "hot": 366463,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%89%93%E9%93%81%E8%8A%B1%E6%BC%94%E5%91%98%E5%85%A8%E8%BA%AB%E7%9D%80%E7%81%AB%E8%B7%B3%E5%85%A5%E6%B9%96%E4%B8%AD%23"
+        },
+        {
+          "rank": 6,
+          "title": "马斯克预判AI明年走向",
+          "hot": 360528,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E5%88%A4AI%E6%98%8E%E5%B9%B4%E8%B5%B0%E5%90%91%23"
+        },
+        {
+          "rank": 7,
+          "title": "TES宣布JackeyLove离队",
+          "hot": 328513,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23"
+        },
+        {
+          "rank": 8,
+          "title": "国家队持仓家底披露",
+          "hot": 323360,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%B6%E9%98%9F%E6%8C%81%E4%BB%93%E5%AE%B6%E5%BA%95%E6%8A%AB%E9%9C%B2%23"
+        },
+        {
+          "rank": 9,
+          "title": "厉娜是知道飞雪粉多才上的节目",
+          "hot": 259391,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E6%98%AF%E7%9F%A5%E9%81%93%E9%A3%9E%E9%9B%AA%E7%B2%89%E5%A4%9A%E6%89%8D%E4%B8%8A%E7%9A%84%E8%8A%82%E7%9B%AE%23"
+        },
+        {
+          "rank": 10,
+          "title": "请原地结婚",
+          "hot": 259288,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AF%B7%E5%8E%9F%E5%9C%B0%E7%BB%93%E5%A9%9A%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-27 15:01:21"
+  "updated_at": "2026-12-27 16:01:15"
 }
