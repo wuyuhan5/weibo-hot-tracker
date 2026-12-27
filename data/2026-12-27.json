@@ -386,7 +386,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81%23"
         }
       ]
+    },
+    "14:00": {
+      "slot": "14:00",
+      "fetched_at": "2026-12-27 14:01:14",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "小狗车库被碾死主人称赔钱没多大意义",
+          "hot": 1130518,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23"
+        },
+        {
+          "rank": 2,
+          "title": "百万主播被家暴第二天照样化妆开播",
+          "hot": 807834,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BE%E4%B8%87%E4%B8%BB%E6%92%AD%E8%A2%AB%E5%AE%B6%E6%9A%B4%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%85%A7%E6%A0%B7%E5%8C%96%E5%A6%86%E5%BC%80%E6%92%AD%23"
+        },
+        {
+          "rank": 3,
+          "title": "以智能制造激活工业新动能",
+          "hot": 659681,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0%E6%BF%80%E6%B4%BB%E5%B7%A5%E4%B8%9A%E6%96%B0%E5%8A%A8%E8%83%BD%23"
+        },
+        {
+          "rank": 4,
+          "title": "郑合惠子任宥纶吵着吵着亲上了",
+          "hot": 619777,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%90%B5%E7%9D%80%E5%90%B5%E7%9D%80%E4%BA%B2%E4%B8%8A%E4%BA%86%23"
+        },
+        {
+          "rank": 5,
+          "title": "马斯克预测2035工作成爱好",
+          "hot": 606919,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B2035%E5%B7%A5%E4%BD%9C%E6%88%90%E7%88%B1%E5%A5%BD%23"
+        },
+        {
+          "rank": 6,
+          "title": "TES宣布JackeyLove离队",
+          "hot": 602300,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23"
+        },
+        {
+          "rank": 7,
+          "title": "文吉儿嘴型被分析后涨粉4000",
+          "hot": 569499,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%90%89%E5%84%BF%E5%98%B4%E5%9E%8B%E8%A2%AB%E5%88%86%E6%9E%90%E5%90%8E%E6%B6%A8%E7%B2%894000%23"
+        },
+        {
+          "rank": 8,
+          "title": "请原地结婚",
+          "hot": 299314,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AF%B7%E5%8E%9F%E5%9C%B0%E7%BB%93%E5%A9%9A%23"
+        },
+        {
+          "rank": 9,
+          "title": "DeepSeek Harness",
+          "hot": 291670,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%20Harness%23"
+        },
+        {
+          "rank": 10,
+          "title": "买短途高铁蹭商务座饭将成历史",
+          "hot": 273469,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-27 13:01:31"
+  "updated_at": "2026-12-27 14:01:14"
 }
