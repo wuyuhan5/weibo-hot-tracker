@@ -848,7 +848,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E4%B9%8C%E5%85%8B%E5%85%B0%E4%BA%BA%E5%8F%A3%E8%BE%83%E6%88%98%E5%89%8D%E5%87%8F%E5%B0%91%E8%BF%91%E4%B8%80%E5%8D%8A%23"
         }
       ]
+    },
+    "20:00": {
+      "slot": "20:00",
+      "fetched_at": "2026-12-27 20:01:15",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "告别信 网红",
+          "hot": 1183477,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%91%8A%E5%88%AB%E4%BF%A1%20%E7%BD%91%E7%BA%A2%23"
+        },
+        {
+          "rank": 2,
+          "title": "胖东来小羊吊坠每人限购1件",
+          "hot": 1091016,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%83%96%E4%B8%9C%E6%9D%A5%E5%B0%8F%E7%BE%8A%E5%90%8A%E5%9D%A0%E6%AF%8F%E4%BA%BA%E9%99%90%E8%B4%AD1%E4%BB%B6%23"
+        },
+        {
+          "rank": 3,
+          "title": "硬核智造擦亮大国名片",
+          "hot": 972844,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A1%AC%E6%A0%B8%E6%99%BA%E9%80%A0%E6%93%A6%E4%BA%AE%E5%A4%A7%E5%9B%BD%E5%90%8D%E7%89%87%23"
+        },
+        {
+          "rank": 4,
+          "title": "文吉儿 许飞",
+          "hot": 944991,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%90%89%E5%84%BF%20%E8%AE%B8%E9%A3%9E%23"
+        },
+        {
+          "rank": 5,
+          "title": "12306回应短途蹭饭商务座成历史",
+          "hot": 440204,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%2312306%E5%9B%9E%E5%BA%94%E7%9F%AD%E9%80%94%E8%B9%AD%E9%A5%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E6%88%90%E5%8E%86%E5%8F%B2%23"
+        },
+        {
+          "rank": 6,
+          "title": "打铁花演员全身着火跳入湖中",
+          "hot": 348647,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%89%93%E9%93%81%E8%8A%B1%E6%BC%94%E5%91%98%E5%85%A8%E8%BA%AB%E7%9D%80%E7%81%AB%E8%B7%B3%E5%85%A5%E6%B9%96%E4%B8%AD%23"
+        },
+        {
+          "rank": 7,
+          "title": "多地官宣不办跨年",
+          "hot": 328697,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9C%B0%E5%AE%98%E5%AE%A3%E4%B8%8D%E5%8A%9E%E8%B7%A8%E5%B9%B4%23"
+        },
+        {
+          "rank": 8,
+          "title": "幽门螺杆菌根除百人仅1到2人再染",
+          "hot": 328538,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E6%A0%B9%E9%99%A4%E7%99%BE%E4%BA%BA%E4%BB%851%E5%88%B02%E4%BA%BA%E5%86%8D%E6%9F%93%23"
+        },
+        {
+          "rank": 9,
+          "title": "马斯克 AI",
+          "hot": 327874,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%20AI%23"
+        },
+        {
+          "rank": 10,
+          "title": "脆皮捏捏",
+          "hot": 327216,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-27 19:01:12"
+  "updated_at": "2026-12-27 20:01:15"
 }
