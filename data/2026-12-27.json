@@ -309,7 +309,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E5%87%A1%E6%B8%85%E6%97%B6%E9%9A%94%E4%B8%A4%E5%B9%B4%E5%A4%8D%E5%87%BA%E5%93%AD%E6%88%8F%E7%9A%84%E8%A1%A8%E7%8E%B0%E5%8A%9B%23"
         }
       ]
+    },
+    "13:00": {
+      "slot": "13:00",
+      "fetched_at": "2026-12-27 13:01:31",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "TES宣布JackeyLove离队",
+          "hot": 1101936,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23"
+        },
+        {
+          "rank": 2,
+          "title": "古巴称不会投降也不会措手不及",
+          "hot": 798586,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E7%A7%B0%E4%B8%8D%E4%BC%9A%E6%8A%95%E9%99%8D%E4%B9%9F%E4%B8%8D%E4%BC%9A%E6%8E%AA%E6%89%8B%E4%B8%8D%E5%8F%8A%23"
+        },
+        {
+          "rank": 3,
+          "title": "我国日均token调用量突破1200万亿",
+          "hot": 792729,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%97%A5%E5%9D%87token%E8%B0%83%E7%94%A8%E9%87%8F%E7%AA%81%E7%A0%B41200%E4%B8%87%E4%BA%BF%23"
+        },
+        {
+          "rank": 4,
+          "title": "郑合惠子任宥纶得知恋情曝光的反应",
+          "hot": 791714,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%BE%97%E7%9F%A5%E6%81%8B%E6%83%85%E6%9B%9D%E5%85%89%E7%9A%84%E5%8F%8D%E5%BA%94%23"
+        },
+        {
+          "rank": 5,
+          "title": "DeepSeek Harness",
+          "hot": 406283,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%20Harness%23"
+        },
+        {
+          "rank": 6,
+          "title": "曾辉曾因自卑主动和韩雨彤断联",
+          "hot": 397009,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E6%9B%BE%E5%9B%A0%E8%87%AA%E5%8D%91%E4%B8%BB%E5%8A%A8%E5%92%8C%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%96%AD%E8%81%94%23"
+        },
+        {
+          "rank": 7,
+          "title": "鲜牛肉43元一斤卤好只卖39块9",
+          "hot": 342077,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B2%9C%E7%89%9B%E8%82%8943%E5%85%83%E4%B8%80%E6%96%A4%E5%8D%A4%E5%A5%BD%E5%8F%AA%E5%8D%9639%E5%9D%979%23"
+        },
+        {
+          "rank": 8,
+          "title": "请原地结婚",
+          "hot": 333703,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AF%B7%E5%8E%9F%E5%9C%B0%E7%BB%93%E5%A9%9A%23"
+        },
+        {
+          "rank": 9,
+          "title": "买短途高铁蹭商务座饭将成历史",
+          "hot": 305678,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23"
+        },
+        {
+          "rank": 10,
+          "title": "古巴已进入备战状态",
+          "hot": 297698,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-27 12:01:13"
+  "updated_at": "2026-12-27 13:01:31"
 }
