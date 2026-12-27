@@ -463,7 +463,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23"
         }
       ]
+    },
+    "15:00": {
+      "slot": "15:00",
+      "fetched_at": "2026-12-27 15:01:21",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "买短途高铁蹭商务座饭将成历史",
+          "hot": 1077360,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23"
+        },
+        {
+          "rank": 2,
+          "title": "TES宣布JackeyLove离队",
+          "hot": 806043,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23"
+        },
+        {
+          "rank": 3,
+          "title": "以智能制造激活工业新动能",
+          "hot": 748205,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0%E6%BF%80%E6%B4%BB%E5%B7%A5%E4%B8%9A%E6%96%B0%E5%8A%A8%E8%83%BD%23"
+        },
+        {
+          "rank": 4,
+          "title": "马斯克预测2035工作成爱好",
+          "hot": 735196,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B2035%E5%B7%A5%E4%BD%9C%E6%88%90%E7%88%B1%E5%A5%BD%23"
+        },
+        {
+          "rank": 5,
+          "title": "文吉儿嘴型被分析后涨粉4000",
+          "hot": 715222,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%90%89%E5%84%BF%E5%98%B4%E5%9E%8B%E8%A2%AB%E5%88%86%E6%9E%90%E5%90%8E%E6%B6%A8%E7%B2%894000%23"
+        },
+        {
+          "rank": 6,
+          "title": "百万主播被家暴第二天照样化妆开播",
+          "hot": 319421,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BE%E4%B8%87%E4%B8%BB%E6%92%AD%E8%A2%AB%E5%AE%B6%E6%9A%B4%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%85%A7%E6%A0%B7%E5%8C%96%E5%A6%86%E5%BC%80%E6%92%AD%23"
+        },
+        {
+          "rank": 7,
+          "title": "曾辉曾因自卑主动和韩雨彤断联",
+          "hot": 277542,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E6%9B%BE%E5%9B%A0%E8%87%AA%E5%8D%91%E4%B8%BB%E5%8A%A8%E5%92%8C%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%96%AD%E8%81%94%23"
+        },
+        {
+          "rank": 8,
+          "title": "DeepSeek Harness",
+          "hot": 276411,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%20Harness%23"
+        },
+        {
+          "rank": 9,
+          "title": "请原地结婚",
+          "hot": 274724,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AF%B7%E5%8E%9F%E5%9C%B0%E7%BB%93%E5%A9%9A%23"
+        },
+        {
+          "rank": 10,
+          "title": "AI的工作效率被严重低估了",
+          "hot": 274161,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23AI%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%95%88%E7%8E%87%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-27 14:01:14"
+  "updated_at": "2026-12-27 15:01:21"
 }
