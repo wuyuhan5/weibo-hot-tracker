@@ -617,7 +617,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E4%BB%B7%E5%80%BC%E8%A7%82%23"
         }
       ]
+    },
+    "17:00": {
+      "slot": "17:00",
+      "fetched_at": "2026-12-28 17:01:31",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "美国打击古巴",
+          "hot": 3695939,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23"
+        },
+        {
+          "rank": 2,
+          "title": "青稚成立新公司",
+          "hot": 1189573,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E6%88%90%E7%AB%8B%E6%96%B0%E5%85%AC%E5%8F%B8%23"
+        },
+        {
+          "rank": 3,
+          "title": "视频回顾2026十大新闻",
+          "hot": 921296,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%A7%86%E9%A2%91%E5%9B%9E%E9%A1%BE2026%E5%8D%81%E5%A4%A7%E6%96%B0%E9%97%BB%23"
+        },
+        {
+          "rank": 4,
+          "title": "美F35战机打击古巴",
+          "hot": 530031,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8EF35%E6%88%98%E6%9C%BA%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23"
+        },
+        {
+          "rank": 5,
+          "title": "GDP最终核实减少1306亿",
+          "hot": 381836,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23GDP%E6%9C%80%E7%BB%88%E6%A0%B8%E5%AE%9E%E5%87%8F%E5%B0%911306%E4%BA%BF%23"
+        },
+        {
+          "rank": 6,
+          "title": "警方通报杭州延安路车祸",
+          "hot": 20039100,
+          "label": "爆",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E6%9D%AD%E5%B7%9E%E5%BB%B6%E5%AE%89%E8%B7%AF%E8%BD%A6%E7%A5%B8%23"
+        },
+        {
+          "rank": 7,
+          "title": "古巴首都响起爆炸声",
+          "hot": 318093,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%A4%E5%B7%B4%E9%A6%96%E9%83%BD%E5%93%8D%E8%B5%B7%E7%88%86%E7%82%B8%E5%A3%B0%23"
+        },
+        {
+          "rank": 8,
+          "title": "男子为讨吉利在新房放烟花女儿气炸",
+          "hot": 264181,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E4%B8%BA%E8%AE%A8%E5%90%89%E5%88%A9%E5%9C%A8%E6%96%B0%E6%88%BF%E6%94%BE%E7%83%9F%E8%8A%B1%E5%A5%B3%E5%84%BF%E6%B0%94%E7%82%B8%23"
+        },
+        {
+          "rank": 9,
+          "title": "郑合惠子叫任宥纶老公",
+          "hot": 231461,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E5%8F%AB%E4%BB%BB%E5%AE%A5%E7%BA%B6%E8%80%81%E5%85%AC%23"
+        },
+        {
+          "rank": 10,
+          "title": "紫色大丽花价值观",
+          "hot": 231249,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E4%BB%B7%E5%80%BC%E8%A7%82%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-28 16:01:13"
+  "updated_at": "2026-12-28 17:01:31"
 }
