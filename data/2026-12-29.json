@@ -771,7 +771,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E9%A6%A8%E4%BA%88%E8%87%AA%E6%9B%9D%E6%82%A3%E6%9D%BE%E5%AD%90%E5%8F%A3%E7%BB%BC%E5%90%88%E7%97%87%23"
         }
       ]
+    },
+    "19:00": {
+      "slot": "19:00",
+      "fetched_at": "2026-12-29 19:01:13",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "白小纯听到青稚名字巨反应",
+          "hot": 977315,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%90%AC%E5%88%B0%E9%9D%92%E7%A8%9A%E5%90%8D%E5%AD%97%E5%B7%A8%E5%8F%8D%E5%BA%94%23"
+        },
+        {
+          "rank": 2,
+          "title": "一张防贫网兜住千家万户的好日子",
+          "hot": 952884,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%BC%A0%E9%98%B2%E8%B4%AB%E7%BD%91%E5%85%9C%E4%BD%8F%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E5%A5%BD%E6%97%A5%E5%AD%90%23"
+        },
+        {
+          "rank": 3,
+          "title": "鸿茅药酒称已有近300年历史",
+          "hot": 927551,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E7%A7%B0%E5%B7%B2%E6%9C%89%E8%BF%91300%E5%B9%B4%E5%8E%86%E5%8F%B2%23"
+        },
+        {
+          "rank": 4,
+          "title": "北面3398元露脐羽绒服卖断货",
+          "hot": 905671,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E9%9D%A23398%E5%85%83%E9%9C%B2%E8%84%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%8D%96%E6%96%AD%E8%B4%A7%23"
+        },
+        {
+          "rank": 5,
+          "title": "美顺与长生",
+          "hot": 879305,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%23"
+        },
+        {
+          "rank": 6,
+          "title": "2027春晚分会场发布",
+          "hot": 857480,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%232027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%8F%91%E5%B8%83%23"
+        },
+        {
+          "rank": 7,
+          "title": "青稚上场白小纯换下",
+          "hot": 820836,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%8A%E5%9C%BA%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%8D%A2%E4%B8%8B%23"
+        },
+        {
+          "rank": 8,
+          "title": "一图看懂美国为何打击古巴",
+          "hot": 802341,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E5%9B%BE%E7%9C%8B%E6%87%82%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23"
+        },
+        {
+          "rank": 9,
+          "title": "外卖小哥还清30万债务又上了大学",
+          "hot": 775468,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%96%E5%8D%96%E5%B0%8F%E5%93%A5%E8%BF%98%E6%B8%8530%E4%B8%87%E5%80%BA%E5%8A%A1%E5%8F%88%E4%B8%8A%E4%BA%86%E5%A4%A7%E5%AD%A6%23"
+        },
+        {
+          "rank": 10,
+          "title": "天霸",
+          "hot": 740285,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-29 18:01:12"
+  "updated_at": "2026-12-29 19:01:13"
 }
