@@ -617,7 +617,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B%E5%88%9B%E5%A7%8B%E4%BA%BA%E7%A7%B0%E4%B8%AD%E7%BE%8EAI%E7%AE%97%E5%8A%9B1%E6%AF%947%23"
         }
       ]
+    },
+    "17:00": {
+      "slot": "17:00",
+      "fetched_at": "2026-12-29 17:01:13",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "警方回应网传南大碎尸案告破",
+          "hot": 3050874,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BD%91%E4%BC%A0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%91%8A%E7%A0%B4%23"
+        },
+        {
+          "rank": 2,
+          "title": "罗翔发谭秦东医生去世说无语凝噎",
+          "hot": 1342280,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%97%E7%BF%94%E5%8F%91%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E5%8E%BB%E4%B8%96%E8%AF%B4%E6%97%A0%E8%AF%AD%E5%87%9D%E5%99%8E%23"
+        },
+        {
+          "rank": 3,
+          "title": "多措并举做实民生保障",
+          "hot": 1207216,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E6%8E%AA%E5%B9%B6%E4%B8%BE%E5%81%9A%E5%AE%9E%E6%B0%91%E7%94%9F%E4%BF%9D%E9%9A%9C%23"
+        },
+        {
+          "rank": 4,
+          "title": "2027春晚分会场发布",
+          "hot": 1205054,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%232027%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%8F%91%E5%B8%83%23"
+        },
+        {
+          "rank": 5,
+          "title": "青稚上场白小纯换下",
+          "hot": 892450,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E4%B8%8A%E5%9C%BA%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%8D%A2%E4%B8%8B%23"
+        },
+        {
+          "rank": 6,
+          "title": "DeepSeek崩了",
+          "hot": 434869,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%B4%A9%E4%BA%86%23"
+        },
+        {
+          "rank": 7,
+          "title": "东方卫视调侃肖战",
+          "hot": 430868,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B0%83%E4%BE%83%E8%82%96%E6%88%98%23"
+        },
+        {
+          "rank": 8,
+          "title": "鸿茅药酒事件后谭秦东找工作碰壁",
+          "hot": 302320,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E5%90%8E%E8%B0%AD%E7%A7%A6%E4%B8%9C%E6%89%BE%E5%B7%A5%E4%BD%9C%E7%A2%B0%E5%A3%81%23"
+        },
+        {
+          "rank": 9,
+          "title": "米村拌饭情况说明",
+          "hot": 298296,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%B1%B3%E6%9D%91%E6%8B%8C%E9%A5%AD%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E%23"
+        },
+        {
+          "rank": 10,
+          "title": "PEL运动会枕头大战",
+          "hot": 294844,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%E8%BF%90%E5%8A%A8%E4%BC%9A%E6%9E%95%E5%A4%B4%E5%A4%A7%E6%88%98%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-29 16:01:15"
+  "updated_at": "2026-12-29 17:01:13"
 }
