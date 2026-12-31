@@ -1156,7 +1156,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E8%B7%A8%E5%B9%B4%E5%BC%80%E5%9C%BA%20%E8%B5%A2%E5%BE%88%E5%A4%A7%23"
         }
       ]
+    },
+    "24:00": {
+      "slot": "24:00",
+      "fetched_at": "2027-01-01 00:01:12",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "2027新年贺词",
+          "hot": 1700409,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23"
+        },
+        {
+          "rank": 2,
+          "title": "新年快乐",
+          "hot": 1585555,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E5%BF%AB%E4%B9%90%23"
+        },
+        {
+          "rank": 3,
+          "title": "带着热爱和期许奔赴2027",
+          "hot": 1273497,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E5%A5%94%E8%B5%B42027%23"
+        },
+        {
+          "rank": 4,
+          "title": "跨年文案",
+          "hot": 1179227,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88%23"
+        },
+        {
+          "rank": 5,
+          "title": "湖南卫视跨年演唱会",
+          "hot": 886767,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%23"
+        },
+        {
+          "rank": 6,
+          "title": "王楚然穿这么美也跟陶喆怪叫吗",
+          "hot": 886664,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%A9%BF%E8%BF%99%E4%B9%88%E7%BE%8E%E4%B9%9F%E8%B7%9F%E9%99%B6%E5%96%86%E6%80%AA%E5%8F%AB%E5%90%97%23"
+        },
+        {
+          "rank": 7,
+          "title": "跨年 吃葡萄",
+          "hot": 886645,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%20%E5%90%83%E8%91%A1%E8%90%84%23"
+        },
+        {
+          "rank": 8,
+          "title": "阿信 假唱",
+          "hot": 886413,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%98%BF%E4%BF%A1%20%E5%81%87%E5%94%B1%23"
+        },
+        {
+          "rank": 9,
+          "title": "湖南卫视杀疯了",
+          "hot": 886292,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86%23"
+        },
+        {
+          "rank": 10,
+          "title": "祝祖国时和岁稔物阜民丰",
+          "hot": 886248,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9D%E7%A5%96%E5%9B%BD%E6%97%B6%E5%92%8C%E5%B2%81%E7%A8%94%E7%89%A9%E9%98%9C%E6%B0%91%E4%B8%B0%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-31 23:01:12"
+  "updated_at": "2027-01-01 00:01:12"
 }
