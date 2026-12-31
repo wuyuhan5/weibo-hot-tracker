@@ -1079,7 +1079,84 @@
           "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%20%E5%AD%A9%E5%AD%90%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%81%87%E5%94%B1%E6%B2%A1%E7%BB%8F%E9%AA%8C%23"
         }
       ]
+    },
+    "23:00": {
+      "slot": "23:00",
+      "fetched_at": "2026-12-31 23:01:12",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "2027新年贺词",
+          "hot": 1091367,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23"
+        },
+        {
+          "rank": 2,
+          "title": "湖南卫视30年母带",
+          "hot": 952721,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%8630%E5%B9%B4%E6%AF%8D%E5%B8%A6%23"
+        },
+        {
+          "rank": 3,
+          "title": "带着热爱和期许奔赴2027",
+          "hot": 751780,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E5%A5%94%E8%B5%B42027%23"
+        },
+        {
+          "rank": 4,
+          "title": "湖南卫视跨年演唱会",
+          "hot": 709113,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%23"
+        },
+        {
+          "rank": 5,
+          "title": "跨年文案",
+          "hot": 708868,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%96%87%E6%A1%88%23"
+        },
+        {
+          "rank": 6,
+          "title": "张凌赫摘面纱已经成神了",
+          "hot": 708700,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86%23"
+        },
+        {
+          "rank": 7,
+          "title": "湖南卫视杀疯了",
+          "hot": 708279,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86%23"
+        },
+        {
+          "rank": 8,
+          "title": "新年贺词全文",
+          "hot": 707916,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23"
+        },
+        {
+          "rank": 9,
+          "title": "JDG开门红",
+          "hot": 707634,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23JDG%E5%BC%80%E9%97%A8%E7%BA%A2%23"
+        },
+        {
+          "rank": 10,
+          "title": "湖南跨年开场 赢很大",
+          "hot": 707382,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E8%B7%A8%E5%B9%B4%E5%BC%80%E5%9C%BA%20%E8%B5%A2%E5%BE%88%E5%A4%A7%23"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-31 22:01:13"
+  "updated_at": "2026-12-31 23:01:12"
 }
