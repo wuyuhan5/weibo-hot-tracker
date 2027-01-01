@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "slots": {
+    "09:00": {
+      "slot": "09:00",
+      "fetched_at": "2027-01-01 09:01:09",
+      "source": "weibo_official",
+      "items": [
+        {
+          "rank": 1,
+          "title": "2027新年贺词",
+          "hot": 1022923,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23"
+        },
+        {
+          "rank": 2,
+          "title": "跨年演唱会各卫视收视率",
+          "hot": 999988,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%84%E5%8D%AB%E8%A7%86%E6%94%B6%E8%A7%86%E7%8E%87%23"
+        },
+        {
+          "rank": 3,
+          "title": "新年贺词的暖心话",
+          "hot": 948417,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E7%9A%84%E6%9A%96%E5%BF%83%E8%AF%9D%23"
+        },
+        {
+          "rank": 4,
+          "title": "湖南卫视倒数",
+          "hot": 915811,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E5%80%92%E6%95%B0%23"
+        },
+        {
+          "rank": 5,
+          "title": "肖战让镜头",
+          "hot": 838613,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%AE%A9%E9%95%9C%E5%A4%B4%23"
+        },
+        {
+          "rank": 6,
+          "title": "吴宜泽身体不适退赛",
+          "hot": 808749,
+          "label": "新",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%B4%E5%AE%9C%E6%B3%BD%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%E9%80%80%E8%B5%9B%23"
+        },
+        {
+          "rank": 7,
+          "title": "湖南卫视杀疯了",
+          "hot": 710545,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E6%9D%80%E7%96%AF%E4%BA%86%23"
+        },
+        {
+          "rank": 8,
+          "title": "车厘子自由了但不好吃了",
+          "hot": 674129,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86%23"
+        },
+        {
+          "rank": 9,
+          "title": "中华儿女血脉相连",
+          "hot": 646776,
+          "label": "",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%8D%8E%E5%84%BF%E5%A5%B3%E8%A1%80%E8%84%89%E7%9B%B8%E8%BF%9E%23"
+        },
+        {
+          "rank": 10,
+          "title": "邓超回应舞台疯了",
+          "hot": 644108,
+          "label": "热",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%82%93%E8%B6%85%E5%9B%9E%E5%BA%94%E8%88%9E%E5%8F%B0%E7%96%AF%E4%BA%86%23"
+        }
+      ]
+    }
+  },
+  "updated_at": "2027-01-01 09:01:09"
+}
